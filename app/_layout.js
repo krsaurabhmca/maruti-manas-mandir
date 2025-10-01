@@ -23,18 +23,7 @@ export default function RootLayout() {
         },
       }}
     >
-      {/* Home/Mandir Tab */}
-      <Tabs.Screen
-        name="index"
-        options={{
-          headerShown: false,
-          title: "मंदिर",
-          tabBarIcon: ({ color, size }) => (
-            <MaterialIcons name="temple-hindu" size={size} color={color} />
-          ),
-        }}
-      />
-
+      
       {/* Mala Tab */}
       <Tabs.Screen
         name="mala"
@@ -63,6 +52,19 @@ export default function RootLayout() {
         }}
       />
 
+      {/* Home/Mandir Tab */}
+      <Tabs.Screen
+        name="index"
+        options={{
+          headerShown: false,
+          title: "मंदिर",
+          tabBarIcon: ({ color, size }) => (
+            <MaterialIcons name="temple-hindu" size={size} color={color} />
+          ),
+        }}
+      />
+
+
       {/* Donate Tab */}
       <Tabs.Screen
         name="donate"
@@ -72,6 +74,20 @@ export default function RootLayout() {
           tabBarIcon: ({ color, size }) => (
             <MaterialCommunityIcons
               name="hand-heart-outline"
+              size={size}
+              color={color}
+            />
+          ),
+        }}
+      />
+       <Tabs.Screen
+        name="map"
+        options={{
+          headerShown: false,
+          title: "पूजा स्थल",
+          tabBarIcon: ({ color, size }) => (
+            <MaterialCommunityIcons
+              name="map-search-outline"
               size={size}
               color={color}
             />
